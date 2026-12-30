@@ -1,0 +1,27 @@
+paper	declaration	status	scope	comparator
+Theorem 1	Layers.theorem_one	PROVED GIVEN	Rigidity for a translation-bounded unit-gap superposition of independently rotated or reflected parallel layers of one class of area at most two.	yes
+Theorem 2	Layers.theorem_two	PROVED GIVEN	One common planar lattice with independent orthogonal and small linear changes and translations. Area at most two plus a positive margin after changes. Centered ball density one half before small displacements. For sufficiently small positive Gaussian parameters, comparison and rigidity at periodic equality hold after displacement.	yes
+Theorem 3	Layers.theorem_three	PROVED GIVEN	Initial parallel layers of area at most two, with the rectangular or Section 9 squared-length condition above the square root of three. Centered ball density one half after small linear changes and before small displacements. For sufficiently small positive Gaussian parameters, comparison and rigidity at periodic equality hold after displacement.	yes
+Proposition 4	Layers.proposition_four	PROVED GIVEN	Rigidity for a translation-bounded unit-gap superposition of parallel layers of area at most two if one occurring class has area at least the square root of three and its nonzero reciprocal vectors shorter than one occur only in that class.	yes
+Section 8	Layers.separated_layers	PROVED GIVEN	Under the exact gap, boundedness and area conditions of Proposition 4, separate classes by squared reciprocal lengths strictly between one half and one.	no
+Section 8.4, ratios	Layers.scaled_layers	PROVED GIVEN	Under the exact gap, boundedness and area conditions of Proposition 4, orthogonal copies at positive scales avoiding the forbidden ratios.	no
+Section 8.4, triangular	Layers.triangular_layers	PROVED GIVEN	Under the exact gap, boundedness and area conditions of Proposition 4, triangular classes of arbitrary positive scales.	no
+Section 8.4, energy	Layers.family_energy	PROVED GIVEN	Under the density, perturbation and parameter conditions of Theorem 3, compact families with pairwise separate short lengths and area at most two before linear changes.	no
+Section 9, exact	Layers.exact_criterion	PROVED GIVEN	Translation-bounded unit-gap mixtures with both Section 9 bounds on the squared shortest reciprocal length above the square root of three in area. All areas at most two.	no
+Section 9, rectangles	Layers.exact_rectangles	PROVED GIVEN	Translation-bounded unit-gap mixtures with rectangular layers above the square root of three in area and unrestricted smaller Bravais layers. All areas at most two.	no
+Section 6	Layers.Integer.check_eq_true	PROVED	Acceptance of the integer subdivision at depth budget 29.	no
+Sections 3 and 8.3	Layers.sampling_step	PROVED GIVEN	Marked sampling estimates on an exclusive class from scalar limit and disk hypotheses.	no
+Sections 4 to 6	Layers.scalene_contradiction	PROVED GIVEN	Contradiction for strictly ordered acute data from the measurements, geometry inputs and successful subdivision.	no
+Sections 7 to 9	Layers.mixed_energy	PROVED GIVEN	Both mixed energy conclusions from Gaussian transfer, small-area and short-vector rigidity and translation closure.	no
+Section 1, common lattice	Layers.common_reference	PROVED	Equivalence between pairwise congruence and a common lattice.	no
+Section 1, convergence	Layers.Witnesses.energyD4_summable	PROVED	Summability of the reference series for every positive Gaussian parameter.	no
+Section 1, positivity	Layers.Witnesses.energyD4_pos	PROVED	Strict positivity of the reference series for every positive Gaussian parameter.	no
+Section 6, report	Layers.Integer.visit_report	PROVED	All 4385 visits, depth 29 and eight terminal counts of the integer subdivision.	no
+Section 8, localization	Layers.repeated_tests	PROVED	Two localization tests under the length, area, determinant and spectral hypotheses of LongPair.YGeometry.	no
+Section 3, scalar inequalities	Layers.ShortPair.zScalarData	PROVED	Local counting, the weighted finite bound on open regions of diameter at most one and contraction for smooth radial multipliers in [0, 1] supported inside disks of radius 0 < s ≤ 1/2. Assumes the unit gap, translation boundedness and layer areas at most two.	no
+Sections 8 and 9, labels	Layers.full_label_sampling	PROVED	Selected sampling and limit for an occurring nonzero reciprocal label shorter than one under Exact X and Areas D 2.	no
+Sections 7 and 9, extraction	Layers.Extraction.zExtraction	PROVED	Extract surviving layers along a vaguely convergent sequence of translated half-density configurations with areas eventually at most eight and a translation-bounded unit-gap limit.	no
+Sections 8 and 9, horizontal averaging	Layers.ImportedZ.horizontal	PROVED	The transverse summability and weighted nonzero Fourier identities under Exact X and Areas D 2.	no
+Section 8.1, signs	Layers.LongPair.zSigns	PROVED	Compatible signs and roles on a countable acyclic family of types with repeated longer lengths in the stated range.	no
+Section 9, tagged layers	Layers.taggedBasis	PROVED	A translated vague limit retaining a tagged layer along a subsequence for an exact unit-gap configuration of layers with areas at most two.	no
+Section 8.1, cycles	Layers.LongPair.zVerification	PROVED	The two cycle estimates are numerically incompatible in the indicated parameter range.	no

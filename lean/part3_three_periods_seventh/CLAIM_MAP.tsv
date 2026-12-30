@@ -1,0 +1,25 @@
+paper	declaration	status	scope	comparator
+Theorem 1	ThreePeriodsSeven.period_classification_seven	PROVED	Translation-bounded counting measure with open unit Fourier gap and three-period lattice of covolume 2u <= 2*sqrt(7) is congruent to D4, taking PlanarBravaisClassification (cited Part II planar Bravais classification) as an explicit named hypothesis.	yes
+Theorem 2	ThreePeriodsSeven.high_density_periods_seven	PROVED	Absolute sigma, epsilon, a0 > 0 giving high-density Gaussian optimality and periodic equality rigidity for half-density configurations with a three-period lattice of covolume <= 2*sqrt(7) + sigma under <= epsilon displacements, taking GapReduction (cited Theorem 2 of the Fourier-gap reduction paper) and PlanarBravaisClassification (cited Part II planar Bravais classification) as explicit named hypotheses.	yes
+1 (witness: sharp endpoint)	ThreePeriodsSeven.checkerboard_threePeriods_sqrt7	PROVED	Non-vacuity and sharpness witness: D4 admits a primitive three-period section orthogonal to (2,1,1,1) of covolume 2*sqrt(7).	no
+1 (witness: planar Bravais)	ThreePeriodsSeven.checkerboard_planarBravais	PROVED	Non-vacuity witness: D4 satisfies PlanarBravaisPlanes with covol2 a = 1.	no
+2 (1)	ThreePeriodsSeven.first_vector_eq1	PROVED	Shortest nonzero horizontal reciprocal vector satisfies |x|^2 < 1 - (u/2 - 1/2)^2 for all sqrt(6) <= u <= sqrt(7).	no
+2 (Hermite 3D)	ThreePeriodsSeven.hermite_three_bounds	PROVED	Three-dimensional Hermite bound |x|^6 <= 1/(2u^2), giving |x|^2 < 7/16 for sqrt(6) <= u, Eq. (1) for u <= 5/2, and |x|^2 < 0.431 for u >= 5/2.	no
+2 (2)	ThreePeriodsSeven.variable_width_sampling	PROVED	Variable-width sampling inequality sum_i l_i <= u for distinct horizontal reciprocal labels y_i with positive widths l_i <= 1 satisfying (l_i + l_j)^2 <= 4(1 - |y_i - y_j|^2).	no
+2.1	ThreePeriodsSeven.exists_obtuse_superbase	PROVED	Existence of an obtuse superbase w_0 + w_1 + w_2 + w_3 = 0 with pairwise inner products <= 0 for any 3D lattice.	no
+2.1 (quadratic form)	ThreePeriodsSeven.norm_sq_eq_formReal	PROVED	Quadratic form identity |sum c_i w_i|^2 = B_x(c) in obtuse superbase coordinates.	no
+2.1 (16-tree det)	ThreePeriodsSeven.gram_det_eq_detReal	PROVED	16-tree spanning-tree determinant identity det(Gram(w_0,w_1,w_2)) = D(x).	no
+2.1 (edge bound)	ThreePeriodsSeven.superbase_edge_lt	PROVED	Initial box bound x_e < 0.55 under failure of Eq. (1) and D(x) <= 0.04.	no
+2.2 (soundness)	ThreePeriodsSeven.CertCore.checkCert_sound	PROVED	Soundness of the pure-Nat certificate checker (cuts, ordering, determinant bounds, box splits, constant and affine variable-width sampling leaves).	no
+2.2 (Range 0)	ThreePeriodsSeven.CertCore.certRange0_ok	PROVED	Pure-Nat kernel certificate excluding u in [2.500, 2.550].	no
+2.2 (Range 1)	ThreePeriodsSeven.CertCore.certRange1_ok	PROVED	Pure-Nat kernel certificate excluding u in [2.550, 2.600].	no
+2.2 (Range 2)	ThreePeriodsSeven.CertCore.certRange2_ok	PROVED	Pure-Nat kernel certificate excluding u in [2.600, 2.625].	no
+2.2 (Range 3)	ThreePeriodsSeven.CertCore.certRange3_ok	PROVED	Pure-Nat kernel certificate excluding u in [2.625, 2.638].	no
+2.2 (Range 4)	ThreePeriodsSeven.CertCore.certRange4_ok	PROVED	Pure-Nat kernel certificate excluding u in [2.638, 2.643].	no
+2.2 (Range 5)	ThreePeriodsSeven.CertCore.certRange5_ok	PROVED	Pure-Nat kernel certificate excluding u in [2.643, 2.645752].	no
+3 (twin heights)	ThreePeriodsSeven.double_stack_of_bound	PROVED	Eq. (1) yields two height progressions DoubleStack D b via FourierGaps twin_heights.	no
+3 (b >= R/2)	ThreePeriodsSeven.first_lower_or_rigid	PROVED	Reduction to |x|^2 >= (1 - u^2/16)/4 or rigidity via PlanarBravaisClassification in the half-stagger case.	no
+4	ThreePeriodsSeven.second_gen_seven	PROVED	Constructs reduced primitive plane SevenPlane P x y z with b^2 + c^2 < C(u) and common pure modes (distinct/half-stagger) or sign -1 (repeated).	no
+5	ThreePeriodsSeven.period_classification_seven_proof	PROVED	Last-direction classification completing Theorem 1 across 0 < u <= sqrt(7).	no
+6	ThreePeriodsSeven.periodClosure_seven	PROVED	Compactness and vague-limit closure for three-period configurations of covolume <= 2*sqrt(7) + 1/(k+1).	no
+6 (Theorem 2 from Theorem 1)	ThreePeriodsSeven.high_density_periods_seven_of_thm1	PROVED	Passage from Theorem 1 and GapReduction to Theorem 2.	no

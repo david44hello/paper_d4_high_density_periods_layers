@@ -1,0 +1,19 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "RotationsPlanar.theorem_1",
+    "RotationsPlanar.theorem_2_part1",
+    "RotationsPlanar.theorem_2_rectangular",
+    "RotationsPlanar.theorem_2_part2",
+    "RotationsPlanar.theorem_2_disjoint",
+    "RotationsPlanar.theorem_3",
+    "RotationsPlanar.corollary_marked_planar"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

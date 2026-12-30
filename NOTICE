@@ -1,0 +1,12 @@
+At High Density, the Torquato–Stillinger (2008) 4D Gaussian Crystallization Conjecture Holds Across Selected Multi-Period, Planar, and Varying Bravais-Layer Classes
+Version 1. Origin of shared auxiliary Lean developments.
+
+Copyright (C) Dave Goel 2026--now. All rights reserved.
+
+The six Lean 4 subprojects assembled under lean/ (Parts 3, 4, 6, 7, 8, and 9)
+are original Lean 4 work by Dave Goel and incorporate supporting lattice,
+Fourier-gap, one-ball, planar-projection, and Gaussian-comparison definitions
+and lemmas from Dave Goel's companion Lean 4 developments for the four-dimensional
+checkerboard lattice and high-density Fourier-gap framework.
+
+Lean 4, Mathlib, and their dependencies retain their own licenses.

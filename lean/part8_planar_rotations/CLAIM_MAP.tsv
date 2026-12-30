@@ -1,0 +1,35 @@
+paper	declaration	status	scope	comparator
+Theorem 1	RotationsPlanar.theorem_1	PROVED	Translation-bounded unit-gap superposition of orientation-preserving rotated and translated copies of one planar Bravais lattice of area ≤ 2 is congruent to D₄ (given explicit typed inputs Y, J, K, H)	yes
+Theorem 2, part 1	RotationsPlanar.theorem_2_part1	PROVED	Translation-bounded unit-gap planar-layer superposition of individual areas ≤ 2 with one layer having a nonzero reciprocal vector of length ≤ 1/√2 is congruent to D₄ (given Y, K, H)	yes
+Theorem 2, rectangular corollary	RotationsPlanar.theorem_2_rectangular	PROVED	Same setting with one rectangular layer of longer side ≥ √2 (given Y, K, H)	yes
+Theorem 2, part 2	RotationsPlanar.theorem_2_part2	PROVED	Same setting with one occurring type of area ≥ √3 sharing no nonzero reciprocal vector of length < 1 with any other occurring type (given Y, K, H)	yes
+Theorem 2, disjoint-reciprocal corollary	RotationsPlanar.theorem_2_disjoint	PROVED	Same setting where distinct occurring types share no nonzero reciprocal vector of length < 1 (given Y, J, K, H)	yes
+Theorem 3	RotationsPlanar.theorem_3	PROVED	Uniform high-density Gaussian energy comparison against D₄ with periodic equality rigidity under small displacements of half-density layers of area ≤ 2 + σ in either perturbed-rotated or all-short-reciprocal class (given G, Y, J, K, H)	yes
+Part VI Corollary	RotationsPlanar.corollary_marked_planar	PROVED	Deterministic marked planar equality at u = 1, h = 1/√2 forcing a translated rotated unit square lattice with (-1)^(i+j) marks (given Y, J, K, H)	yes
+Witnesses	RotationsPlanar.Witnesses.checkerboard_witnesses	PROVED	Explicit area-2 planar layer decomposition of D₄ realizing all Theorem 1 and Theorem 2 hypotheses	no
+Witnesses	RotationsPlanar.Witnesses.markedZ2_isMarkedSquare	PROVED	Standard marked unit square lattice witness for the Part VI Corollary	no
+Part II.1	RotationsPlanar.PartIIHorizontal.dualBasis2_spec	PROVED	Explicit dual basis specification for rank-two planar Bravais lattices	no
+Part II.1	RotationsPlanar.PartIIHorizontal.transverse_data_of_unit_gap	PROVED	Transverse simplicity, uniform separation, local counts, unweighted gap, and marked horizontal-frequency gaps for areas ≤ 2	no
+Part II.2	RotationsPlanar.PartIISubfamily.subfamily_case1_equality	PROVED	Følner subfamily diffraction limit and square DiffractionEquality for Case 1 (short reciprocal ≤ 1/√2)	no
+Part II.2	RotationsPlanar.PartIISubfamily.subfamily_case2_equality	PROVED	Følner subfamily diffraction limit and square/triangular DiffractionEquality for Case 2 (isolated large type)	no
+Part II.3	RotationsPlanar.PartIIRecovery.rigid_of_subfamily_equality	PROVED	Rooted unselected-site recovery and reduction to D₄ rigidity from SubfamilyLimitData	no
+Part III	RotationsPlanar.PartIIIGeometry.exists_reduced_basis	PROVED	Existence of a Lagrange-reduced basis for every rank-two planar Bravais lattice	no
+Part III	RotationsPlanar.PartIIIGeometry.reduced_det_identity	PROVED	Reciprocal determinant identity u⁻² = 4xy - (x + y - z)²	no
+Part III	RotationsPlanar.PartIIIGeometry.short_vectors_in_reduced	PROVED	Exhaustive list {±v, ±w, ±(w - v)} of nonzero dual vectors of norm < 1 when x > 1/2	no
+Part III	RotationsPlanar.PartIIIGeometry.rotated_type_unique_of_unique_line	PROVED	Type uniqueness from a single shared unique-length line under SO(2) rotations	no
+Part III	RotationsPlanar.PartIIIGeometry.acyclic_path_sign_propagation	PROVED	Consistent role and sign propagation on acyclic shared-direction line-graph components	no
+Part IV.1-2	RotationsPlanar.PartIVTraces.partIV_shorter_equal_impossible	PROVED	Aggregated Følner traces, contraction U_s, second-moment bound, joint Bessel, and exclusion of 1/2 < x = y < z	no
+Part IV.3	RotationsPlanar.PartIVIntermediate.partIV_intermediate_contra	PROVED	Strict intermediate-angle analytic contradiction for 0.30 ≤ e < 2(h - 1/2)	no
+Part IV.4	RotationsPlanar.PartIVSmallAngle.partIV_small_angle_bootstrap	PROVED	Small-angle parameter bootstrap e > 0, a < 0.01, h > 0.70, δ ≤ 0.37 e⁴ for e ≤ 0.30	no
+Part IV.4	RotationsPlanar.PartIVSmallAngle.partIV_sector_separation	PROVED	Uniform sector separation slack ‖ξ - s‖² ≤ h² - 0.05 e	no
+Part IV.4	RotationsPlanar.PartIVSmallAngle.partIV_small_angle_final	PROVED	Three-interval final analytic contradiction 20 e³ F_{0.20,0.20}(e) < 2 M_s²/(u - π/4) - M_s	no
+Part V.2	RotationsPlanar.PartVVectors.cycle_vectors_exist	PROVED	Explicit unit vectors on n-cycles with orthonormal 4-slot pairs and neighbor inner product 2d - 1	no
+Part V.2	RotationsPlanar.PartVVectors.cos_pi_div_n_ge_d0	PROVED	Cycle angle bound cos(π/n) ≥ d₀ = 1 - 2(1 - x/y)²	no
+Part V.3	RotationsPlanar.PartVCert.fullTree_valid	PROVED	Pure kernel (by decide) verification of the 448-leaf, 895-visit, depth-21 integer enclosure certificate	no
+Part V.3	RotationsPlanar.PartVSoundness.partV_enclosure_sound	PROVED	Real soundness bridge from the kernel-checked integer certificate to gainL and d₀	no
+Part V.3	RotationsPlanar.PartVRetained.partV_no_cycle_params	PROVED	Combined exclusion of all x < y = z cycle parameters including the retained triangular box	no
+Part V.1-4	RotationsPlanar.PartVSlots.partV_cycle_impossible	PROVED	Four-slot operator trace inequalities excluding shared-direction cycles	no
+Part V.4	RotationsPlanar.PartVSlots.partIII_acyclic_rigid	PROVED	Acyclic shared-direction component rigidity via sign propagation and inputs Y/K/H	no
+Part VI	RotationsPlanar.LayerCompact.exists_layer_subseq_limit	PROVED	Subsequential extraction of limiting planar layer decompositions under uniform area and count bounds	no
+Part VI	RotationsPlanar.PartVITransfer.theorem_3_proof	PROVED	Compactness transfer and Input_G deduction of Theorem 3	no
+Part VI	RotationsPlanar.PartVICorollary.corollary_marked_planar_proof	PROVED	4D √2 ℤ² lift and Theorem 1 deduction of the deterministic marked planar Corollary	no
